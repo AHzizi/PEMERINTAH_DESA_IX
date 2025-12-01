@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "question": "Rencana pembangunan jangka menengah Desa adalah rencana kegiatan pembangunan Desa untuk jangka waktu :",
+    "options": [
+      "3 Tahun",
+      "4 Tahun",
+      "5 Tahun",
+      "6 Tahun"
+    ],
+    "correctAnswer": 3,
+    "explanation": "RPJM Desa adalah Rencana Kegiatan Pembangunan Desa untuk jangka waktu **6 (enam) tahun**. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 79 ayat 2**)."
+  },
+  {
+    "id": 2,
+    "question": "Rencana kerja Pemerintah Desa adalah penjabaran dari rencana pembangunan jangka menengah Desa untuk jangka waktu :",
+    "options": [
+      "4 Tahun",
+      "3 Tahun",
+      "2 Tahun",
+      "1 Tahun"
+    ],
+    "correctAnswer": 3,
+    "explanation": "RKP Desa adalah penjabaran dari RPJM Desa untuk jangka waktu **1 (satu) tahun**. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 79 ayat 3**)."
+  },
+  {
+    "id": 3,
+    "question": "Dana Desa adalah dana yang bersumber dari :",
+    "options": [
+      "Anggaran Kecamatan",
+      "Anggaran Kabupaten",
+      "Anggaran Provinsi",
+      "Anggaran Pendapatan dan Belanja Negara"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Dana Desa adalah dana yang bersumber dari **Anggaran Pendapatan dan Belanja Negara (APBN)** yang diperuntukkan bagi Desa. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 72 ayat 1 huruf b**)."
+  },
+  {
+    "id": 4,
+    "question": "Alokasi dana Desa adalah :",
+    "options": [
+      "Dana yang dibagikan secara merata",
+      "Dana yang diterima dari Pemerintah Pusat",
+      "Dana yang diterima dari Kecamatan",
+      "Dana yang diterima Desa dari APBD Kabupaten"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Alokasi Dana Desa (ADD) adalah dana perimbangan yang diterima Kabupaten/Kota dalam APBD setelah dikurangi Dana Alokasi Khusus, yang bersumber dari **APBD Kabupaten/Kota**. (Dasar Hukum: **PP No. 43 Tahun 2014, Pasal 96 ayat 1**)."
+  },
+  {
+    "id": 5,
+    "question": "Bendahara Desa adalah unsur staf :",
+    "options": [
+      "Kepala Seksi di Desa",
+      "Kepala Urusan di Desa",
+      "Kepala Dusun di Desa",
+      "Sekretariat Desa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bendahara Desa merupakan bagian dari **Sekretariat Desa**, tepatnya adalah Kepala Urusan Keuangan. (Dasar Hukum: **Permendagri No. 84 Tahun 2015, Pasal 6 ayat 2**)."
+  },
+  {
+    "id": 6,
+    "question": "Tahun anggaran adalah tahun pelaksanaan anggaran selama kurun waktu :",
+    "options": [
+      "4 Tahun",
+      "3 Tahun",
+      "1 Tahun",
+      "2 Tahun"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tahun Anggaran adalah satu tahun, mulai dari tanggal **1 Januari sampai dengan 31 Desember**. (Dasar Hukum: **Permendagri No. 20 Tahun 2018 tentang Pengelolaan Keuangan Desa, Pasal 1 angka 16**)."
+  },
+  {
+    "id": 7,
+    "question": "Pengaturan keuangan Desa diselenggarakan dengan ruang lingkup tersebut dibawah ini, kecuali",
+    "options": [
+      "Keuangan Desa",
+      "Pendapatan Desa",
+      "Perhitungan Penerimaan Desa",
+      "APBDes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ruang lingkup Keuangan Desa meliputi **Pendapatan Desa, Belanja Desa, dan Pembiayaan Desa** yang tertuang dalam APBDes. 'Perhitungan Penerimaan Desa' bukan istilah resmi dalam ruang lingkupnya. (Dasar Hukum: **Permendagri No. 20 Tahun 2018, Pasal 2 ayat 1**)."
+  },
+  {
+    "id": 8,
+    "question": "Keuangan Desa adalah semua hak dan kewajiban Desa yang dapat dinilai dengan :",
+    "options": [
+      "Kerja Perangkat Desa menarik pajak",
+      "Penerimaan dari Pajak Bumi dan Bangunan",
+      "Uang dan barang yang berhubungan dengan pelaksaan hak dan kewajiban Desa",
+      "Iuaran pembangunan dari setiap warga masyarakat"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Keuangan Desa adalah semua hak dan kewajiban Desa yang dapat dinilai dengan **uang serta segala sesuatu berupa uang dan barang** yang berhubungan dengan pelaksanaan hak dan kewajiban Desa. (Dasar Hukum: **Permendagri No. 20 Tahun 2018, Pasal 1 angka 1**)."
+  },
+  {
+    "id": 9,
+    "question": "Pengelolaan Keuangan Desa dikelola dalam masa :",
+    "options": [
+      "3 Tahun",
+      "2 Tahun",
+      "1 Tahun",
+      "4 Tahun"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Pengelolaan Keuangan Desa dilakukan secara tahunan yang meliputi **satu tahun anggaran**. (Dasar Hukum: **Permendagri No. 20 Tahun 2018, Pasal 3 ayat 1**)."
+  },
+  {
+    "id": 10,
+    "question": "Sekretaris Desa dalam pengelolaan keuangan Desa mempunyai tugas sebagai :",
+    "options": [
+      "Pengawas",
+      "Penyeleksi",
+      "Koordinator",
+      "Pembelanja"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sekretaris Desa bertindak selaku **Koordinator Pelaksana Teknis Pengelolaan Keuangan Desa (PTPKD)**. (Dasar Hukum: **Permendagri No. 20 Tahun 2018, Pasal 4 ayat 2**)."
+  },
+  {
+    "id": 11,
+    "question": "Pengaturan Desa menurut Undang-undang Nomor 6 Tahun 2014 Tentang Desa berasaskan tersebut dibawah ini, kecuali :",
+    "options": [
+      "Kewilayahan",
+      "Partisipasi",
+      "Pemberdayaan",
+      "Kesetaraan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Asas pengaturan Desa meliputi: kepastian hukum, kepentingan nasional, keberagaman, kebersamaan, kekeluargaan, kegotongroyongan, **keterbukaan**, keadilan, kesetaraan, partisipasi, akuntabilitas, dan **pemberdayaan**. **Kewilayahan** bukanlah asas pengaturan Desa. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 3**)."
+  },
+  {
+    "id": 12,
+    "question": "Batas Wilayah Desa yang dinyatakan dalam bentuk Peta Desa ditetapkan dengan :",
+    "options": [
+      "Peraturan Bupati",
+      "Peraturan Camat",
+      "Peraturan Desa",
+      "Peraturan Gubernur"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Penetapan batas wilayah Desa yang dituangkan dalam peta desa ditetapkan dengan **Peraturan Bupati/Walikota**. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 13 ayat 3**)."
+  },
+  {
+    "id": 13,
+    "question": "Penyelenggaraan Pemerintah Desa berdasarkan azas tersebut dibawah ini, kecuali :",
+    "options": [
+      "Pendapatan asli Desa",
+      "Kepastian Hukum",
+      "Keterbukaan",
+      "Profesionalitas"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Penyelenggaraan Pemerintahan Desa berasaskan: Kepastian Hukum, Kepentingan Umum, Keterbukaan, Profesionalitas, dll. **Pendapatan asli Desa** adalah sumber keuangan, bukan asas penyelenggaraan. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 26 ayat 1**)."
+  },
+  {
+    "id": 14,
+    "question": "Perangkat Desa terdiri dari tersebut dibawah ini, kecuali :",
+    "options": [
+      "Pelaksana Kesukuan",
+      "Pelaksana Kewilayahan",
+      "Pelaksana Teknis",
+      "Pelaksana Sekretaris Desa"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Perangkat Desa terdiri atas **Sekretariat Desa, Pelaksana Kewilayahan, dan Pelaksana Teknis**. **Pelaksana Kesukuan** bukan merupakan struktur resmi Perangkat Desa. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 48**)."
+  },
+  {
+    "id": 15,
+    "question": "Musyawarah Desa dilaksanakan paling kurang :",
+    "options": [
+      "Sekali dalam setahun",
+      "Dua kali dalam setahun",
+      "Tiga kali dalam setahun",
+      "Empat kali dalam setahun"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Musyawarah Desa diselenggarakan oleh BPD paling kurang **1 (satu) kali dalam 1 (satu) tahun**. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 54 ayat 1**)."
+  },
+  {
+    "id": 16,
+    "question": "Anggota Badan Pemusyawaratan Desa merupakan wakil dari penduduk Desa berdasarkan :",
+    "options": [
+      "Ketokohan warga",
+      "Keterwakilan Wilayah",
+      "Keterpandangan warga",
+      "Kepribadian warga"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Anggota BPD merupakan wakil dari penduduk Desa berdasarkan **keterwakilan wilayah** yang ditetapkan secara musyawarah dan mufakat. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 55 huruf b**)."
+  },
+  {
+    "id": 17,
+    "question": "Anggota Badan Pemusyawaratan Desa dapat dipilih untuk masa keanggotan paling banyak :",
+    "options": [
+      "4 kali secara berturut-turut atau tidak secara berturut-turut",
+      "3 kali secara berturut-turut atau tidak secara berturut-turut",
+      "2 kali secara berturut-turut atau tidak secara berturut-turut",
+      "1 kali secara berturut-turut atau tidak secara berturut-turut"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Anggota BPD memegang jabatan selama **6 (enam) tahun** terhitung sejak tanggal pengucapan sumpah/janji dan dapat dipilih kembali untuk **paling banyak 3 (tiga) kali masa jabatan** secara berturut-turut atau tidak berturut-turut. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 57**)."
+  },
+  {
+    "id": 18,
+    "question": "Usia anggota Badan Pemusyawaratan Desa :",
+    "options": [
+      "Paling rendah 21 Tahun / pernah menikah",
+      "Paling rendah 20 Tahun / pernah menikah",
+      "Paling rendah 19 Tahun / pernah menikah",
+      "Paling rendah 18 Tahun / pernah menikah"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Calon Anggota BPD harus berusia paling rendah **20 (dua puluh) tahun** atau pernah menikah. (Dasar Hukum: **PP No. 43 Tahun 2014, Pasal 61 huruf c**)."
+  },
+  {
+    "id": 19,
+    "question": "Jenis Peraturan di Desa terdiri atas tersebut dibawah ini :",
+    "options": [
+      "Peraturan Kepala Desa",
+      "Peraturan Kepala Desa bersama Camat",
+      "Peraturan bersama Kepala Desa",
+      "Peraturan Desa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Jenis Peraturan di Desa terdiri atas **Peraturan Desa** dan Peraturan Kepala Desa. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 69 ayat 1**)."
+  },
+  {
+    "id": 20,
+    "question": "Rancangan Peraturan Desa Tentang Anggaran Pendapatan dan Belanja Desa, Pungutan, Tata Ruang dan Organisasi Pemerintah Desa harus mendapatkan evaluasi dari :",
+    "options": [
+      "Kepala Desa dan BPD",
+      "Bupati",
+      "Camat",
+      "Kepala Bagian Pemerintahan Desa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rancangan Peraturan Desa mengenai APBDes, pungutan, tata ruang, dan organisasi Pemerintah Desa wajib dievaluasi oleh **Bupati/Walikota**. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 69 ayat 3**)."
+  },
+  {
+    "id": 21,
+    "question": "Yang dimaksud dengan Pemerintah Desa adalah :",
+    "options": [
+      "Kepala Desa dan BPD sebagai unsur penyelenggara desa.",
+      "Kepala Desa dan Perangkat Desa lainnya sebagai unsur penyelenggaraan Pemerintah Desa.",
+      "Kepala Desa dan Perangkat Desa sebagai unsur penyelenggara Pemerintah Desa.",
+      "Kepala Desa dan Sekretaris Desa sebagai unsur penyelenggara Pemerintah Desa."
+    ],
+    "correctAnswer": 2,
+    "explanation": "**Pemerintah Desa** adalah **Kepala Desa** dibantu **Perangkat Desa** sebagai unsur penyelenggara Pemerintahan Desa. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 1 ayat 3**)."
+  },
+  {
+    "id": 22,
+    "question": "Yang dimaksud dengan Pemerintahan Desa adalah :",
+    "options": [
+      "Penyelenggaraan urusan pemerintahan oleh Pemerintah Desa dalam mengatur dan mengurus kepentingan masyarakat setempat berdasarkan asal usul dan adat istiadat setempat yang diakui dan dihormati dalam sistem pemerintahan Negara Kesatuan Republik Indonesia.",
+      "Penyelenggaraan urusan pemerintahan oleh Pemerintah Desa dan LPMD dalam mengatur dan mengurus kepentingan masyarakat setempat berdasarkan asal usul dan adat istiadat setempat yang diakui dan dihormati dalam sistem pemerintahan Negara Kesatuan Republik Indonesia.",
+      "Penyelenggaraan urusan pemerintahan oleh Pemerintah Desa dan BPD dalam mengatur dan mengurus kepentingan masyarakat setempat berdasarkan asal usul dan adat istiadat setempat yang diakui dan dihormati dalam sistem pemerintahan Negara Kesatuan Republik Indonesia.",
+      "Penyelenggaraan urusan pemerintahan oleh Pemerintah Desa dan Tokoh Masyarakat Desa dalam mengatur dan mengurus kepentingan masyarakat setempat berdasarkan asal usul dan adat istiadat setempat yang diakui dan dihormati dalam sistem pemerintahan Negara Kesatuan Republik Indonesia."
+    ],
+    "correctAnswer": 2,
+    "explanation": "**Pemerintahan Desa** adalah penyelenggaraan urusan pemerintahan dan kepentingan masyarakat setempat oleh **Pemerintah Desa dan BPD**. Jawaban C paling sesuai karena Pemerintahan Desa merupakan gabungan peran eksekutif (Pemerintah Desa) dan legislatif (BPD) Desa. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 1 ayat 2**)."
+  },
+  {
+    "id": 23,
+    "question": "BPD adalah singkatan dari :",
+    "options": [
+      "Badan Perwakilan Desa",
+      "Badan Permufakatan Desa",
+      "Badan Permusyawaratan Desa",
+      "Badan Perhimpunan Masyarakat Desa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "BPD adalah singkatan dari **Badan Permusyawaratan Desa**. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 1 ayat 4**)."
+  },
+  {
+    "id": 24,
+    "question": "APBDesa adalah singkatan dari :",
+    "options": [
+      "Anggaran Penerimaan dan Biaya Desa",
+      "Anggaran Penerimaan dan Belanja Desa",
+      "Anggaran Pendapatan dan Belanja Desa",
+      "Anggaran Pemasukan dan Belanja Desa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "APBDesa adalah singkatan dari **Anggaran Pendapatan dan Belanja Desa**. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 1 ayat 7**)."
+  },
+  {
+    "id": 25,
+    "question": "Peraturan Desa dibuat oleh :",
+    "options": [
+      "Sekretaris Desa bersama LPM",
+      "Kepala Desa bersama LPM",
+      "Kepala Desa bersama BPD",
+      "Sekretaris Desa bersama BPD"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Peraturan Desa ditetapkan oleh **Kepala Desa setelah dibahas dan disepakati bersama Badan Permusyawaratan Desa (BPD)**. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 69 ayat 2**)."
+  },
+  {
+    "id": 26,
+    "question": "Masa jabatan Kepala Desa selama :",
+    "options": [
+      "5 Tahun",
+      "4 Tahun",
+      "7 Tahun",
+      "6 Tahun"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Kepala Desa memegang jabatan selama **6 (enam) tahun** terhitung sejak tanggal pelantikan. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 39 ayat 1**)."
+  },
+  {
+    "id": 27,
+    "question": "Masa Jabatan Perangkat Desa :",
+    "options": [
+      "Setinggi – tingginya 58 Tahun",
+      "Setinggi – tingginya 55 Tahun",
+      "Setinggi – tingginya 57 Tahun",
+      "Setinggi – tingginya 60 Tahun"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Perangkat Desa diangkat dengan usia paling rendah 20 tahun dan paling tinggi **60 (enam puluh) tahun**. (Dasar Hukum: **PP No. 11 Tahun 2019 tentang Perubahan Kedua atas PP No. 43 Tahun 2014, Pasal 50 ayat 3 huruf b**)."
+  },
+  {
+    "id": 28,
+    "question": "Setelah masa habis jabatannya Kepala Desa dapat diangkat kembali melalui pemilihan untuk :",
+    "options": [
+      "Empat kali masa Jabatan",
+      "Satu kali masa Jabatan",
+      "Tiga kali masa Jabatan",
+      "Dua kali masa Jabatan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Kepala Desa dapat menjabat paling banyak **3 (tiga) kali masa jabatan** secara berturut-turut atau tidak berturut-turut. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 39 ayat 2**)."
+  },
+  {
+    "id": 29,
+    "question": "Kepala Desa diberhentikan karena hal-hal tersebut dibawah ini, kecuali :",
+    "options": [
+      "Berakhir masa Jabatannya dan sudah dilantik Pejabat yang baru.",
+      "Meninggal dunia.",
+      "Melakukan tindak pidana dan sudah mendapatkan keputusan tetap dari pengadilan.",
+      "Menyelenggarakan hiburan di Balai Desa."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Penyelenggaraan hiburan di Balai Desa (kecuali melanggar norma) bukanlah alasan yang diatur dalam undang-undang untuk pemberhentian Kepala Desa. Alasan resmi mencakup meninggal dunia, permintaan sendiri, atau diberhentikan (karena masa jabatan berakhir, melanggar larangan, tidak melaksanakan kewajiban, atau dipidana). (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 40 & 41**)."
+  },
+  {
+    "id": 30,
+    "question": "Dalam melaksanakan tugasnya Perangkat Desa bertanggung jawab kepada :",
+    "options": [
+      "Kepala Desa dan BPD",
+      "BPD",
+      "Camat",
+      "Kepala Desa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Perangkat Desa bertanggung jawab kepada **Kepala Desa** dalam melaksanakan tugas dan fungsinya. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 48 ayat 1**)."
+  },
+  {
+    "id": 31,
+    "question": "Panitia pengisian Perangkat Desa dibentuk oleh :",
+    "options": [
+      "Kepala Desa bersama BPD",
+      "Camat atas usul Kepala Desa",
+      "Camat dan kepala Desa",
+      "Kepala Desa dan Sekretaris Desa"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pembentukan Panitia Pengisian Perangkat Desa ditetapkan dengan **Keputusan Kepala Desa setelah berkonsultasi dengan Camat/nama lain**. Namun, berdasarkan proses Musyawarah, panitia sering dibentuk melalui musyawarah **Kepala Desa dan BPD**. (Dasar Hukum: **Permendagri No. 67 Tahun 2017 tentang Perubahan atas Permendagri No. 83 Tahun 2015, Pasal 4 ayat 3**)."
+  },
+  {
+    "id": 32,
+    "question": "Perangkat Desa dilarang melakukan tindakan tersebut dibawah ini, kecuali :",
+    "options": [
+      "Melaksanakan pemungutan Pajak Bumi dan Bangunan kepada masyarakat.",
+      "Menjadi pengurus Partai Politik",
+      "Merangkap Jabatan sebagai Ketua dan atau anggota Lembaga Desa.",
+      "Terlibat dalam kampanye pemilihan umum"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Perangkat Desa dilarang menjadi pengurus parpol, merangkap jabatan di lembaga desa, dan terlibat kampanye. Namun, **Melaksanakan pemungutan PBB kepada masyarakat** (sebagai bagian dari tugas pelayanan dan administrasi) bukanlah larangan jika diatur dalam ketentuan. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 51**)."
+  },
+  {
+    "id": 33,
+    "question": "Perangkat Desa diberhentikan karena hal-hal berikut, kecuali :",
+    "options": [
+      "Melakukan jalan sehat",
+      "Berakhir masa Jabatannya",
+      "Meninggal dunia",
+      "Melakukan tindak pidana dan sudah mendapatkan keputusan tetap dari pengadilan."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Alasan resmi pemberhentian Perangkat Desa meliputi: meninggal dunia, permintaan sendiri, atau diberhentikan (karena usia, melanggar larangan, tidak melaksanakan kewajiban, atau dipidana). **Melakukan jalan sehat** jelas bukan alasan pemberhentian. (Dasar Hukum: **PP No. 11 Tahun 2019, Pasal 52**)."
+  },
+  {
+    "id": 34,
+    "question": "Biaya pencalonan dan pengangkatan Perangkat Desa dibebankan kepada yang tersebut dibawah ini, kecuali :",
+    "options": [
+      "Dana pinjaman yang mengikat",
+      "Pemerintah Desa",
+      "Swadaya Masyarakat",
+      "Dana-Dana lainnya yang sah"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Biaya pengisian Perangkat Desa dibebankan pada APBDes, swadaya masyarakat, dan sumber dana lain yang sah. **Dana pinjaman yang mengikat** tidak diperbolehkan. (Dasar Hukum: **Permendagri No. 67 Tahun 2017, Pasal 10**)."
+  },
+  {
+    "id": 35,
+    "question": "Pembentukan panitia pemilihan Kepala Desa ditetapkan dengan :",
+    "options": [
+      "Keputusan Kepala Desa",
+      "Peraturan Desa",
+      "Peraturan Kepala Desa",
+      "Keputusan BPD"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pembentukan panitia pemilihan Kepala Desa ditetapkan dengan **Keputusan BPD**. (Dasar Hukum: **PP No. 43 Tahun 2014, Pasal 40 ayat 1**)."
+  },
+  {
+    "id": 36,
+    "question": "Perangakat Desa bertugas :",
+    "options": [
+      "Membantu Kepala Desa dalam mengurus tanah bengkok dan memungut PBB.",
+      "Membantu Kepala Desa dalam melaksanakan tugas dan kewenangannya.",
+      "Melaksanakan administrasi Desa dan mengolah tanah bengkok saja.",
+      "Membantu tugas-tugas anggota BPD dan LPM."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tugas umum Perangkat Desa adalah **membantu Kepala Desa** dalam melaksanakan tugas dan wewenangnya. (Dasar Hukum: **UU No. 6 Tahun 2014 tentang Desa, Pasal 48 ayat 1**)."
+  },
+  {
+    "id": 37,
+    "question": "Desa diatur dengan :",
+    "options": [
+      "Undang-Undang No 2 Tahun 2014 Tentang Desa",
+      "Undang-Undang No 6 Tahun 2014 Tentang Desa",
+      "Undang-Undang No 4 Tahun 2014 Tentang Desa",
+      "Undang-Undang No 8 Tahun 2014 Tentang Desa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Desa diatur dengan **Undang-Undang Nomor 6 Tahun 2014 tentang Desa**. (Dasar Hukum: **Judul UU No. 6 Tahun 2014**)."
+  },
+  {
+    "id": 38,
+    "question": "Masa kerja Perangkat Desa terhitung sejak :",
+    "options": [
+      "Pendaftaran Seleksi",
+      "Pengangkatan/Pelantikan",
+      "Melengkapi syarat-syarat",
+      "Mengikuti tes atau ujian seleksi"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Masa kerja Perangkat Desa dimulai sejak tanggal surat keputusan **Pengangkatan/Pelantikan**. (Dasar Hukum: **PP No. 11 Tahun 2019, Pasal 50 ayat 1**)."
+  },
+  {
+    "id": 39,
+    "question": "Pendapatan Perangkat Desa antara lain dibawah ini, kecuali :",
+    "options": [
+      "Menerima SILTAP/PTAPD setiap bulan",
+      "Menerima bagian komisi dari Proyek Desa",
+      "Menerima Tunjangan yang bersumber dari APBDes",
+      "Penerimaan lain yang sah"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Penghasilan Perangkat Desa bersumber dari Siltap/PTAPD, tunjangan dari APBDes, dan penerimaan lain yang sah. **Menerima bagian komisi dari Proyek Desa** melanggar larangan Perangkat Desa untuk tidak menerima uang, barang, dan/atau jasa dari pihak lain yang dapat memengaruhi keputusan atau tindakannya. (Dasar Hukum: **PP No. 11 Tahun 2019, Pasal 51 & Pasal 53**)."
+  },
+  {
+    "id": 40,
+    "question": "Sanksi administrasi bagi Perangkat Desa yang melanggar larangan tersebut dibawah ini, kecuali :",
+    "options": [
+      "Teguran tertulis",
+      "Melakukan kerja sukarela",
+      "Teguran lisan",
+      "Pemberhentian sementara"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jenis sanksi administratif meliputi teguran lisan, teguran tertulis, dan/atau pemberhentian sementara. **Melakukan kerja sukarela** bukanlah bentuk sanksi administratif. (Dasar Hukum: **PP No. 11 Tahun 2019, Pasal 52 ayat 5**)."
+  },
+  {
+    "id": 41,
+    "question": "Perangkat Desa yang diberhentikan sementara diberikan penghasilan sebesar :",
+    "options": [
+      "60 %",
+      "55 %",
+      "75 %",
+      "40 %"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Perangkat Desa yang diberhentikan sementara diberikan penghasilan sebesar **75% (tujuh puluh lima persen)** dari penghasilan tetapnya. (Dasar Hukum: **PP No. 11 Tahun 2019, Pasal 52 ayat 8**)."
+  },
+  {
+    "id": 42,
+    "question": "Para Kepala Urusan di Desa dipimpin oleh :",
+    "options": [
+      "Kepala Desa",
+      "Camat",
+      "Sekretaris Desa",
+      "Ketua BPD"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kepala Urusan (Kaur) merupakan unsur staf **Sekretariat Desa** yang dipimpin oleh Sekretaris Desa. (Dasar Hukum: **Permendagri No. 84 Tahun 2015, Pasal 6 ayat 2**)."
+  },
+  {
+    "id": 43,
+    "question": "Para Kepala Seksi merupakan unsur pembantu dan pelaksana tugas operasional :",
+    "options": [
+      "Sekretaris Desa",
+      "Camat",
+      "Kepala Desa",
+      "Ketua BPD"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kepala Seksi (Kasi) merupakan unsur pelaksana teknis yang bertugas **membantu Kepala Desa** sebagai pelaksana tugas operasional. (Dasar Hukum: **Permendagri No. 84 Tahun 2015, Pasal 8**)."
+  },
+  {
+    "id": 44,
+    "question": "Para Kepala Dusun merupakan satuan tugas kewilayahan yang membantu :",
+    "options": [
+      "Sekretaris Desa",
+      "Kepala Seksi Pemerintahan",
+      "Kepala Desa",
+      "Kepala Urusan Umum"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kepala Dusun (Kadus) adalah unsur pelaksana kewilayahan yang bertugas **membantu Kepala Desa** dalam pelaksanaan tugas di wilayahnya. (Dasar Hukum: **Permendagri No. 84 Tahun 2015, Pasal 10**)."
+  },
+  {
+    "id": 45,
+    "question": "Tingkat perkembangan Desa :",
+    "options": [
+      "Swakelola, Swadaya, Swaraya",
+      "Swarasa, Swawarna, Swawawasan",
+      "Swasembada, Swakarya, Swadaya",
+      "Swasembada, Swakelola, Swadaya"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tingkat perkembangan Desa (sebelumnya) dikenal dengan Desa **Swasembada (maju), Swakarya (berkembang), dan Swadaya (kurang berkembang)**. (Dasar Hukum: **Secara umum berdasarkan Pembangunan Desa, meski saat ini lebih dikenal IDM: Mandiri, Maju, Berkembang, Tertinggal, Sangat Tertinggal**)."
+  },
+  {
+    "id": 46,
+    "question": "Hari Sumpah Pemuda diperingati setiap tanggal :",
+    "options": [
+      "28 November",
+      "28 September",
+      "28 Agustus",
+      "28 Oktober"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sumpah Pemuda diperingati setiap tanggal **28 Oktober**."
+  },
+  {
+    "id": 47,
+    "question": "Salah satu pahlawan Revolusi :",
+    "options": [
+      "Ahmad Albar",
+      "Ahmad Dani",
+      "Ahmad Raffi",
+      "Ahmad Yani"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Jenderal TNI Anumerta **Ahmad Yani** adalah salah satu Pahlawan Revolusi Indonesia."
+  },
+  {
+    "id": 48,
+    "question": "Yang bukan nama Daerah Kabupaten/Kota di Provinsi Jawa Tengah adalah :",
+    "options": [
+      "Brebes",
+      "Pekalongan",
+      "Purbalingga",
+      "Purwokerto"
+    ],
+    "correctAnswer": 3,
+    "explanation": "**Purwokerto** adalah ibu kota Kabupaten Banyumas, bukan merupakan Kabupaten/Kota yang berdiri sendiri."
+  },
+  {
+    "id": 49,
+    "question": "Yang bukan nama Wilayah Kecamatan di Kabupaten Brebes adalah :",
+    "options": [
+      "Losari",
+      "Bumiayu",
+      "Salem",
+      "Bumijawa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "**Bumijawa** adalah nama Kecamatan yang berada di Kabupaten Tegal, bukan Kabupaten Brebes."
+  },
+  {
+    "id": 50,
+    "question": "Lagu Indonesia Raya diciptakan oleh :",
+    "options": [
+      "Kusbini",
+      "C. Simanjuntak",
+      "L. Manik",
+      "W.R. Supratman"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Lagu kebangsaan Indonesia Raya diciptakan oleh **Wage Rudolf Supratman (W.R. Supratman)**."
+  },
+  {
+    "id": 51,
+    "question": "Dalam konsep Islam ada yang disebut dengan criteria baik dan buruk, Ilmu yang mempelajarinya disebut Ilmu :",
+    "options": [
+      "Fiqh",
+      "Kalam",
+      "Faraid",
+      "Akhlak"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Ilmu yang mempelajari baik dan buruk, atau moral, disebut **Ilmu Akhlak**."
+  },
+  {
+    "id": 52,
+    "question": "Rukun wudhu ada :",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "6"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Rukun wudhu terdiri dari **6** perkara: Niat, membasuh muka, membasuh kedua tangan sampai siku, mengusap sebagian kepala, membasuh kaki sampai mata kaki, dan tertib."
+  },
+  {
+    "id": 53,
+    "question": "Kemampuan untuk memilah mana yang baik dan mana yang buruk adalah definisi dari :",
+    "options": [
+      "Baligh",
+      "Akil",
+      "Mukalaf",
+      "Tamyiz"
+    ],
+    "correctAnswer": 3,
+    "explanation": "**Tamyiz** artinya membedakan, yaitu kemampuan seorang anak untuk membedakan antara yang baik dan buruk."
+  },
+  {
+    "id": 54,
+    "question": "Kemudahan dalam menjalankan ibadah diperbolehkan dengan menunda atau mengganti kewajiban disebut :",
+    "options": [
+      "Jama",
+      "Qodlo",
+      "Udzur",
+      "Rukhsih"
+    ],
+    "correctAnswer": 3,
+    "explanation": "**Rukhsah** adalah keringanan atau kemudahan yang diberikan dalam pelaksanaan ibadah karena adanya sebab-sebab tertentu (misalnya sakit atau dalam perjalanan)."
+  },
+  {
+    "id": 55,
+    "question": "Pengganti kewajiban karena adanya halangan permanen dalam menjalankan keajiban disebut :",
+    "options": [
+      "Jizyah",
+      "Kifarat",
+      "Sedekah",
+      "Fidyah"
+    ],
+    "correctAnswer": 3,
+    "explanation": "**Fidyah** adalah denda (pengganti) berupa memberi makan fakir miskin sebagai pengganti puasa yang ditinggalkan karena halangan permanen (misalnya terlalu tua atau sakit menahun)."
+  },
+  {
+    "id": 56,
+    "question": "Tanggal 11, 12, 13 Dzulhijjah disebut juga dengan hari :",
+    "options": [
+      "Tasyriq",
+      "Nisfsyaban",
+      "Syawal",
+      "Nahri"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tanggal **11, 12, dan 13 Dzulhijjah** disebut **Hari Tasyriq**, yaitu hari disunnahkan untuk menyembelih kurban dan hari diharamkannya berpuasa."
+  },
+  {
+    "id": 57,
+    "question": "Kerajaan Islam yang pertama berdiri di Pulau Jawa adalah :",
+    "options": [
+      "Demak",
+      "Pajang",
+      "Mataram",
+      "Cirebon"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kesultanan **Demak** (berdiri akhir abad ke-15) diakui secara umum sebagai kerajaan Islam pertama di Pulau Jawa."
+  },
+  {
+    "id": 58,
+    "question": "Salah satu Wali yang menggunakan budaya untuk berdakwah adalah Sunan :",
+    "options": [
+      "Kalijaga",
+      "Giri",
+      "Kudus",
+      "Bonang"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sunan **Kalijaga** terkenal karena menggunakan media budaya Jawa seperti wayang, gamelan, dan tembang dalam berdakwah."
+  },
+  {
+    "id": 59,
+    "question": "Perceraian dimana laki-laki tidak bisa lagi mengawini bekas istrinya kecuali istrinya telah dinikahi orang dan diceraikan disebut :",
+    "options": [
+      "Talak Bain",
+      "Khulu",
+      "Tala Roja",
+      "Rafakh"
+    ],
+    "correctAnswer": 0,
+    "explanation": "**Talak Bain Kubro** (Talak Tiga/Talak Besar) adalah talak yang tidak bisa dirujuk, kecuali jika mantan istri tersebut menikah lagi dengan orang lain dan bercerai secara wajar. Jawaban **Talak Bain** merujuk pada jenis talak yang menghilangkan hak rujuk."
+  },
+  {
+    "id": 60,
+    "question": "Saat ayah tidak ada, maka yang bisa menjadi Wali adalah :",
+    "options": [
+      "Kakek",
+      "Adik",
+      "Paman",
+      "Kakak"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Urutan wali nikah adalah: Ayah, **Kakek** (dari pihak Ayah), saudara laki-laki kandung, saudara laki-laki seayah, Paman (saudara Ayah), dan seterusnya."
+  },
+  {
+    "id": 61,
+    "question": "Dilihat dari segi kualitas maka hadist dibagi menjadi :",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Dari segi kualitas, Hadits dibagi menjadi **3** jenis: Shahih, Hasan, dan Dhaif (Lemah)."
+  },
+  {
+    "id": 62,
+    "question": "Berpuasa sunah senin kamis merupakan salah satu contoh sunah :",
+    "options": [
+      "Qauliyah",
+      "Filiyah",
+      "Takririyah",
+      "Hamiyah"
+    ],
+    "correctAnswer": 1,
+    "explanation": "**Fi'liyah** adalah sunah yang berupa perbuatan/amalan Rasulullah SAW, seperti berpuasa dan tata cara shalat."
+  },
+  {
+    "id": 63,
+    "question": "Al-quran terdiri dari berapa surat :",
+    "options": [
+      "111 Surat",
+      "114 Surat",
+      "113 Surat",
+      "112 Surat"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Al-Qur'an terdiri dari **114 Surat**."
+  },
+  {
+    "id": 64,
+    "question": "Adapun ayatnya terdiri dari berapa ayat :",
+    "options": [
+      "6667 ayat",
+      "6666 ayat",
+      "6665 ayat",
+      "6664 ayat"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jumlah ayat dalam Al-Qur'an yang paling populer di Indonesia (menurut riwayat Hafsh dari 'Ashim) adalah **6666 ayat**."
+  },
+  {
+    "id": 65,
+    "question": "Keistimewaan yang diberikan pada para Nabi disebut :",
+    "options": [
+      "Kharomah",
+      "Mukjizat",
+      "Maunah",
+      "Sihir"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Keistimewaan atau kejadian luar biasa yang diberikan kepada para Nabi dan Rasul untuk membuktikan kenabiannya disebut **Mukjizat**."
+  },
+  {
+    "id": 66,
+    "question": "5 Nabi pilihan bisa disebut juga :",
+    "options": [
+      "Ulil albab",
+      "Ulinnuha",
+      "Ululazmi",
+      "Ulil absor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Lima Nabi yang memiliki ketabahan luar biasa, yaitu Nabi Nuh, Ibrahim, Musa, Isa, dan Muhammad, disebut **Ulul Azmi**."
+  },
+  {
+    "id": 67,
+    "question": "Organisasi Islam pertama yang muncul di Indonesia adalah :",
+    "options": [
+      "Al-Irsyad",
+      "NU",
+      "Muhamadiyah",
+      "Al-Washliyah"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Organisasi Islam modern di Indonesia yang berdiri paling awal (1912) adalah **Muhammadiyah** (oleh KH Ahmad Dahlan)."
+  },
+  {
+    "id": 68,
+    "question": "Dalam Islam ada 4 madhabutama, adapun di Indonesia mayoritas bermadhab :",
+    "options": [
+      "Hanafi",
+      "Maliki",
+      "Syafii",
+      "Hambali"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mayoritas umat Islam di Indonesia menganut Mazhab **Syafi'i** dalam fiqih."
+  },
+  {
+    "id": 69,
+    "question": "Masa setelah sahabat disebut generasi :",
+    "options": [
+      "Salafusolih",
+      "Tabiittabiin",
+      "Tabiin",
+      "Abasiyah"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Generasi setelah Sahabat (murid Sahabat) disebut **Tabi'in**. Generasi setelah Tabi'in disebut Tabi'ut Tabi'in."
+  },
+  {
+    "id": 70,
+    "question": "Kewajiban melaksanakan ibadah puasa dimulai pada tahun :",
+    "options": [
+      "4 H",
+      "3 H",
+      "2 H",
+      "5 H"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kewajiban puasa Ramadan ditetapkan pada bulan Sya'ban tahun **2 Hijriah**."
+  },
+  {
+    "id": 71,
+    "question": "Hari Qiyamat disebut juga yaumul :",
+    "options": [
+      "Barzah",
+      "Jamah",
+      "Qiron",
+      "Hisab"
+    ],
+    "correctAnswer": 3,
+    "explanation": "**Yaumul Hisab** adalah hari perhitungan amal perbuatan manusia di akhirat."
+  },
+  {
+    "id": 72,
+    "question": "Meminjam barang kepada orang dengan disertai jaminan adalah :",
+    "options": [
+      "Wakalah",
+      "Wadiah",
+      "Hiwalah",
+      "Addamnu"
+    ],
+    "correctAnswer": 3,
+    "explanation": "**Al-Dhamān (Addamnu)** atau jaminan adalah akad pemberian jaminan oleh penjamin kepada pihak lain untuk memenuhi kewajiban pihak yang ditanggung."
+  },
+  {
+    "id": 73,
+    "question": "Adapun mengalihkan hutang ke pihak ketiga disebut :",
+    "options": [
+      "Wadiah",
+      "Hiwalah",
+      "Addamu",
+      "Wakalah"
+    ],
+    "correctAnswer": 1,
+    "explanation": "**Hiwalah** adalah pengalihan utang dari tanggungan orang yang berutang (muhīl) kepada tanggungan orang lain (muhāl 'alaih)."
+  },
+  {
+    "id": 74,
+    "question": "Sholat minta hujan disebut sholat :",
+    "options": [
+      "Khauf",
+      "Tahajud",
+      "Dhuha",
+      "Istisqo"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Shalat yang dilakukan untuk memohon turunnya hujan saat terjadi kekeringan adalah Shalat **Istisqa**."
+  },
+  {
+    "id": 75,
+    "question": "Hukuman yang bersifat mendidik dan mengingatkan disebut :",
+    "options": [
+      "Rajam",
+      "Jiid",
+      "Hudud",
+      "Takzir"
+    ],
+    "correctAnswer": 3,
+    "explanation": "**Ta'zīr** adalah hukuman atas pelanggaran syariat yang jenis dan kadarnya ditentukan oleh hakim/penguasa (bersifat mendidik), berbeda dengan had yang sudah ditetapkan syariat."
+  },
+  {
+    "id": 76,
+    "question": "Kalimat yang terletak di awal paragraf adalah kalimat :",
+    "options": [
+      "Deduktif",
+      "Induktif",
+      "Campuran",
+      "Oktife Pasif"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Paragraf **Deduktif** menempatkan kalimat utama (gagasan pokok) di awal paragraf."
+  },
+  {
+    "id": 77,
+    "question": "Apa yang dimaksud dengan kalimat induktif :",
+    "options": [
+      "Kalimat yang terletak di akhir paragraph",
+      "Kalimat yang terletak di awal paragraph",
+      "Kalimat yang terletak di awal dan akhir paragraph",
+      "Kalimat yang terletak di tengah paragraph"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Paragraf **Induktif** menempatkan kalimat utama (kesimpulan) di **akhir paragraf**."
+  },
+  {
+    "id": 78,
+    "question": "Penggunaan kata penghubung korelatif dalam kalimat berikut ini yang tepat adalah :",
+    "options": [
+      "Bukan hanya masalah PKL yang memusingkan Pemda Kota Malang tetapi juga masalah pemukiman liar",
+      "Bukan hanya masalah PKL yang memusingkan Pemda Kota Malang melainkan juga masalah pemukiman liar",
+      "Bukan hanya masalah PKL yang memusingkan Pemda Kota Malang namun juga masalah pemukiman liar",
+      "Bukan hanya masalah PKL yang memusingkan Pemda Kota Malang sangat juga masalah pemukiman liar"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pasangan konjungsi korelatif yang tepat adalah **bukan hanya... tetapi juga...** (PUEBI/KBBI)."
+  },
+  {
+    "id": 79,
+    "question": "Susunan proses wawancara adalah :",
+    "options": [
+      "Tahap inti, penutup, pembuka, pendahuluan",
+      "Pembukuan, pendahuluan, penutup, tahap inti",
+      "Penutup, pembuka, pendahuluan, tahap inti",
+      "Pendahuluan, pembuka, tahap inti dan penutup"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Urutan logis proses wawancara adalah **Pendahuluan** (perkenalan), **Pembuka** (pemanasan), **Tahap Inti** (pertanyaan utama), dan **Penutup** (kesimpulan/salam penutup)."
+  },
+  {
+    "id": 80,
+    "question": "Wawancara mengapa pada proses :",
+    "options": [
+      "Dialog",
+      "Surat-suratan",
+      "Teks",
+      "Radio"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Wawancara adalah proses tanya jawab lisan secara tatap muka (atau media lain) yang melibatkan **Dialog** antara pewawancara dan narasumber."
+  },
+  {
+    "id": 81,
+    "question": "Keterangan atau laporan mengenai kejadian atau peristiwa yang hangat disebut dengan :",
+    "options": [
+      "Resensi",
+      "Berita",
+      "Wawancara",
+      "Topik"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Laporan mengenai kejadian atau peristiwa yang hangat disebut **Berita**."
+  },
+  {
+    "id": 82,
+    "question": "Tulisan, ulasan/ timbangan mengenai nilai sebuah buku atau hasil karya disebut dengan :",
+    "options": [
+      "Berita",
+      "Resensi",
+      "Wawancara",
+      "Topik"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tulisan yang berisi ulasan atau timbangan mengenai nilai sebuah buku atau karya disebut **Resensi**."
+  },
+  {
+    "id": 83,
+    "question": "Surat resmi yang dikeluarkan oleh instansi pemerintahan adalah surat :",
+    "options": [
+      "Niaga",
+      "Dinas",
+      "Sosial",
+      "Kuasa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Surat yang digunakan untuk kepentingan dinas (instansi pemerintah atau swasta) disebut **Surat Dinas**."
+  },
+  {
+    "id": 84,
+    "question": "Surat resmi yang digunakan oleh perusahaan atau badan usaha termasuk surat :",
+    "options": [
+      "Dinas",
+      "Niaga",
+      "Sosial",
+      "Kuasa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Surat yang digunakan dalam urusan perniagaan/bisnis oleh perusahaan disebut **Surat Niaga**."
+  },
+  {
+    "id": 85,
+    "question": "Surat yang digunakan untuk organisasi kemasyarakatan adalah surat :",
+    "options": [
+      "Dinas",
+      "Sosial",
+      "Niaga",
+      "Kuasa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Surat yang berkaitan dengan kegiatan kemasyarakatan atau kemanusiaan oleh organisasi nirlaba sering disebut **Surat Sosial**."
+  },
+  {
+    "id": 86,
+    "question": "Jenis karangan yang menceritakan rangkaian peristiwa atau pengalaman berdasarkan waktu disebut karangan :",
+    "options": [
+      "Eksposisi",
+      "Deskripsi",
+      "Narasi",
+      "Argumentasi"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Karangan yang berisi cerita rangkaian peristiwa berdasarkan urutan waktu (kronologis) disebut **Narasi**."
+  },
+  {
+    "id": 87,
+    "question": "Jenis karangan yang melukiskan atau menggambarkan suatu objek apa adanya adalah karangan :",
+    "options": [
+      "Narasi",
+      "Eksposisi",
+      "Deskripsi",
+      "Argumentasi"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Karangan yang tujuannya melukiskan objek sehingga pembaca seolah-olah melihat atau merasakan objek tersebut disebut **Deskripsi**."
+  },
+  {
+    "id": 88,
+    "question": "Surat yang tidak mempunyai kepala surat adalah surat :",
+    "options": [
+      "Dinas",
+      "Pribadi",
+      "Kuasa",
+      "Niaga"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Surat yang tidak menggunakan kop atau kepala surat resmi (lambang instansi) adalah **Surat Pribadi**."
+  },
+  {
+    "id": 89,
+    "question": "Kata drama berasal dari bahasa :",
+    "options": [
+      "Jerman",
+      "Indonesia",
+      "Yunani",
+      "China"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kata **'drama'** berasal dari bahasa **Yunani** yaitu **'Drao'** yang berarti berbuat, bertindak, berlaku, atau beraksi."
+  },
+  {
+    "id": 90,
+    "question": "Susunan naskah drama yang benar adalah :",
+    "options": [
+      "Tokoh, perwatakan, alur, tema",
+      "Tokoh, alur, perwatakan, tema",
+      "Alur, tokoh, perwatakan, tema",
+      "Perwatakan, tokoh, alur, tema"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Unsur-unsur pokok dalam naskah drama meliputi: **Alur/Plot** (rangkaian peristiwa), **Tokoh** (pelaku), **Perwatakan** (karakter), dan **Tema** (gagasan pokok)."
+  },
+  {
+    "id": 91,
+    "question": "Sebagai suatu bentuk cerita yang berisi konflik, sikap dan sifat manusia dalam bentuk dialog disebut :",
+    "options": [
+      "Wawancara",
+      "Surat",
+      "Karangan",
+      "Drama"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bentuk cerita yang dipentaskan dan didominasi oleh **dialog** serta konflik disebut **Drama**."
+  },
+  {
+    "id": 92,
+    "question": "Susunan penulisan membuat kerangka-kerangka adalah :",
+    "options": [
+      "Pembahasan, pendahuluan, penutup",
+      "Penutup, pendahuluan, pembahasan",
+      "Pembahasan, penutup, pendahuluan",
+      "Pendahuluan, pembahasan, penutup"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Susunan umum kerangka karangan (karya ilmiah) yang baku terdiri dari **Pendahuluan, Isi/Pembahasan**, dan **Penutup/Kesimpulan**."
+  },
+  {
+    "id": 93,
+    "question": "Kalimat yang tidak mempunyai kemungkinan banyak tafsir adalah kalimat :",
+    "options": [
+      "Induktif",
+      "Deduktif",
+      "Campuran",
+      "Ambigu"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Kalimat yang mempunyai lebih dari satu tafsir (makna ganda) disebut kalimat **Ambigu**. Kalimat yang baik seharusnya tidak ambigu."
+  },
+  {
+    "id": 94,
+    "question": "Kalimat yang berupa gagasan utama atau inti kalimat yaitu :",
+    "options": [
+      "Induktif",
+      "Deduktif",
+      "Ambigu",
+      "Utama"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Kalimat yang memuat gagasan pokok, inti, atau topik bahasan disebut **Kalimat Utama**."
+  },
+  {
+    "id": 95,
+    "question": "Kalimat yang berisi gagasan pendukung yang berupa pengulangan dan fakta-fakta adalah :",
+    "options": [
+      "Utama",
+      "Induktif",
+      "Deduktif",
+      "Penjelas"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Kalimat yang berfungsi mendukung, menjelaskan, atau memperjelas Kalimat Utama disebut **Kalimat Penjelas**."
+  },
+  {
+    "id": 96,
+    "question": "Surat yang berisi pelimpahan kewenangan dari pemberi kuasa adalah surat :",
+    "options": [
+      "Kuasa",
+      "Niaga",
+      "Sosial",
+      "Dinas"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Surat yang isinya melimpahkan wewenang kepada orang lain untuk melakukan tindakan tertentu disebut **Surat Kuasa**."
+  },
+  {
+    "id": 97,
+    "question": "Jenis karangan yang bertujuan untuk mempengaruhi pembaca dengan bukti-bukti atau alasan adalah karangan :",
+    "options": [
+      "Argumentasi",
+      "Narasi",
+      "Deskripsi",
+      "Eksposisi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Karangan yang berisi pendapat penulis yang disertai data dan bukti kuat dengan tujuan meyakinkan pembaca disebut **Argumentasi**."
+  },
+  {
+    "id": 98,
+    "question": "Jenis karangan yang bertujuan menambah pengetahuan pembaca dengan cara memaparkan informasi secara akurat :",
+    "options": [
+      "Eksposisi",
+      "Narasi",
+      "Deskripsi",
+      "Argumentasi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Karangan yang bertujuan menjelaskan atau memaparkan suatu informasi secara faktual untuk menambah pengetahuan pembaca disebut **Eksposisi**."
+  },
+  {
+    "id": 99,
+    "question": "Jenis karangan yang bertujuan untuk mempengaruhi pembaca dengan bukti-bukti, alasan alasan atau pendapat yang kuat sehingga pembaca mau mengikuti gagasan yang dikemukakan oleh penulisan tersebut :",
+    "options": [
+      "Eksposisi",
+      "Narasi",
+      "Deskripsi",
+      "Argumentasi"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Karangan yang tujuannya untuk membujuk dan memengaruhi pembaca agar mengikuti ide penulis dengan menyajikan argumen disebut **Persuasi** (meskipun dalam konteks pilihan ganda ini, **Argumentasi** adalah jawaban yang paling mendekati Persuasi karena menggunakan bukti dan alasan kuat)."
+  },
+  {
+    "id": 100,
+    "question": "Proses dialog antara orang yang mencari informasi dengan orang yang memberikan informasi disebut",
+    "options": [
+      "Wawancara",
+      "Resensi",
+      "Berita",
+      "Topik"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Proses tanya jawab (dialog) untuk mendapatkan informasi dari narasumber disebut **Wawancara**."
+  }
+]
